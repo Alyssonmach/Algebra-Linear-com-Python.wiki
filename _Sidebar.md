@@ -7,5 +7,4 @@
 |[5. Compilando](https://github.com/Alyssonmach/Algebra-Linear-com-Python/wiki/Compilando)|
 |[6. Baixando Arquivos do GitHub](https://github.com/Alyssonmach/Algebra-Linear-com-Python/wiki/Baixando-Arquivos-do-GitHub)|
 |[7. Usando o binder para compilar os programas](https://github.com/Alyssonmach/Algebra-Linear-com-Python/wiki/Usando-o-binder-para-compilar-os-programas)|
-|[8. Usando o Azure Notebooks da Microsoft](https://github.com/Alyssonmach/Algebra-Linear-com-Python/wiki/Usando-o-Azure-Notebooks-da-Microsoft)|
 |[9. Minicurso de Git GitHub](https://github.com/Alyssonmach/Algebra-Linear-com-Python/wiki/Minicurso-de-Git-GitHub)|
