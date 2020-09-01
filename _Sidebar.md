@@ -1,7 +1,7 @@
 |**Menu**|
 |:------------:|
 |[1. Conteúdos](https://github.com/Alyssonmach/Algebra-Linear-com-Python/wiki/Conte%C3%BAdos)|
-|[2. As Instruções](https://github.com/Alyssonmach/Algebra-Linear-com-Python/wiki/As-instru%C3%A7%C3%B5es)|
+|[2. Instruções](https://github.com/Alyssonmach/Algebra-Linear-com-Python/wiki/As-instru%C3%A7%C3%B5es)|
 |[3. Pré-requisitos](https://github.com/Alyssonmach/Algebra-Linear-com-Python/wiki/Pr%C3%A9-requisitos)|
 |[4. Instalando](https://github.com/Alyssonmach/Algebra-Linear-com-Python/wiki/Instalando)|
 |[5. Compilando](https://github.com/Alyssonmach/Algebra-Linear-com-Python/wiki/Compilando)|
